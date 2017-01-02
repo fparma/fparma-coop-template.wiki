@@ -4,7 +4,7 @@
 
 This guide assumes that you already have an idea, a terrain, and a loadout in mind for a mission.
 
-## Prepping your environment 
+## Prepping the editor
 
 Once you've downloaded the .zip file in releases, extract the FP_Template.VR folder into ~/Documents/Arma 3 - Other Profiles/(username)/missions.  Copy the folder and rename the copied folder as (mission name).(map name).  Here are the map names that correlate to the maps:
 
