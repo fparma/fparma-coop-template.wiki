@@ -37,3 +37,8 @@ Once you've downloaded the .zip file in releases, extract the FP_Template.VR fol
 * Celle 2 - .mbg_celle2
 
 After that, fire up Arma 3, go to the editor, open up your map, and when it loads, at the top go to Scenario > Open and open up your mission.
+
+## Editing the mission
+
+When you open up your mission, you will see a bunch of preplaced units and structures and they may be under the map or over it.  Go ahead and place them on a solid surface.  The FP Template already includes pre-grouped squads and elements.  Feel free to add and delete what you need, but keep note about what units are placed.  When you hover over the unit, you should see something like B_Soldier_F.  This is the unit name that the loadout script uses to add certain loadouts to certain units.  If you add a unit that is not defined to have a loadout, a warning will pop up in game.
+
