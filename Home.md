@@ -1,0 +1,1 @@
+Welcome to the mission making guide!  Refer to the links in the sidebar for articles.
