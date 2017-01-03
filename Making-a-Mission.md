@@ -68,11 +68,6 @@ Make sure that the last entry does not have a trailing comma, everyone before th
 
 For example on how to reuse files, see rifleman_at.sqf, plt.sqf, and pilot.sqf. `#include` means: take the file and paste it on this line
 
-If you DONT want to use loadouts, comment or remove **line 16** in `description.ext`
+If you DON'T want to use loadouts, comment or remove **line 16** in `description.ext`
 It's safe to delete the `loadouts` folder after that
-
-The `scripts` folder have plenty of useful scripts to use in the the mission
-Open them up and see how to use them!
-
-It's safe to delete the `scripts` folder if you're not using anything from there.
 
