@@ -69,5 +69,5 @@ Make sure that the last entry does not have a trailing comma, everyone before th
 For example on how to reuse files, see rifleman_at.sqf, plt.sqf, and pilot.sqf. `#include` means: take the file and paste it on this line
 
 If you DON'T want to use loadouts, comment or remove **line 16** in `description.ext`
-It's safe to delete the `loadouts` folder after that
+It's safe to delete the `loadouts` folder after that.
 
