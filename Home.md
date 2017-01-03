@@ -2,7 +2,7 @@
 
 ## Intro
 
-This guide assumes that you already have an idea, a terrain, and a loadout in mind for a mission.
+This guide is purely technical, and assumes that you already have an idea, a terrain, and a loadout in mind for a mission. Refer to "Making a Fun Mission" for help and inspiration.
 
 ## Prepping the editor
 
