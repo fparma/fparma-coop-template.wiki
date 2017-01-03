@@ -2,7 +2,7 @@
 
 ## Intro
 
-This guide is purely technical, and assumes that you already have an idea, a terrain, and a loadout in mind for a mission. Refer to "Making a Fun Mission" for help and inspiration.
+This guide is purely technical, and assumes that you already have an idea, a terrain, and a loadout in mind for a mission. Refer to "Making a Fun Mission" for help, tips, and inspiration.
 
 ## Prepping the editor
 
@@ -41,4 +41,14 @@ After that, fire up Arma 3, go to the editor, open up your map, and when it load
 ## Editing the mission
 
 When you open up your mission, you will see a bunch of preplaced units and structures and they may be under the map or over it.  Go ahead and place them on a solid surface.  The FP Template already includes pre-grouped squads and elements.  Feel free to add and delete what you need, but keep note about what units are placed.  When you hover over the unit, you should see something like B_Soldier_F.  This is the unit name that the loadout script uses to add certain loadouts to certain units.  If you add a unit that is not defined to have a loadout, a warning will pop up in game.
+
+## AI and the mission
+
+For the sake of framerate, it is best to only place a few AI where first contact will be made.  Consider defining a patrol around an area so that the AI doesn't look lifeless.  As the players progress through the mission, clean up the dead bodies and destroyed vehicles and spawn more enemies ahead of the players.
+
+It is helpful to have an assistant Zeus to help you do this.
+
+## Making loadouts
+
+wip
 
